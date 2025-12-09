@@ -1,0 +1,105 @@
+[00:00:05.343] Server  LOG     
+[00:00:05.345] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:05.346] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:05.347] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:05.347] Server  LOG     
+[00:00:05.348] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:05.348] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:05.349] Server  LOG     
+[00:00:07.429] Server  LOG      ✓ Ready in 6s
+[00:00:51.200] Server  LOG      ○ Compiling / ...
+[00:01:04.204] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:04.582] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:04.582] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:01:04.582] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200377592}
+[00:01:33.211] Browser LOG     [v0] Login attempt: admin@studybuddy.com
+[00:01:33.212] Browser LOG     [v0] Authentication result: {"email":"admin@studybuddy.com","firstName":"Admin","id":"admin1","lastName":"User","password":"Admin@123","role":"admin"}
+[00:01:33.212] Browser LOG     [v0] Redirecting to: /admin/dashboard
+[00:01:36.372] Server  LOG      ○ Compiling /admin/dashboard ...
+[00:01:38.280] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3001/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200411276}
+[00:01:46.461] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:46.662] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:46.662] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/users","route":"/admin/users"}
+[00:01:46.662] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://localhost:3001/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200419661}
+[00:01:52.519] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:52.823] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:52.823] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:01:52.824] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3001/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200425742}
+[00:01:55.097] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:55.295] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:55.295] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/courses","route":"/admin/courses"}
+[00:01:55.296] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin/courses color: rgb(120, 120, 120) color: inherit {"dp":"/admin/courses","o":"http://localhost:3001/admin/courses","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200428291}
+[00:01:57.157] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:57.335] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:57.335] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:01:57.335] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3001/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200430340}
+[00:01:59.225] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:59.476] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:59.476] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/settings","route":"/admin/settings"}
+[00:01:59.476] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin/settings color: rgb(120, 120, 120) color: inherit {"dp":"/admin/settings","o":"http://localhost:3001/admin/settings","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200432487}
+[00:02:01.860] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:02.139] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:02.139] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:02:02.139] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3001/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200435148}
+[00:02:06.697] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200439696}
+[00:02:20.872] Browser LOG     [v0] Login attempt: prof.smith@faculty.com
+[00:02:20.872] Browser LOG     [v0] Authentication result: {"email":"prof.smith@faculty.com","firstName":"Professor","id":"f1","lastName":"Smith","password":"Faculty@123","role":"faculty"}
+[00:02:20.872] Browser LOG     [v0] Redirecting to: /faculty/dashboard
+[00:02:22.619] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/dashboard","o":"http://localhost:3001/faculty/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200455625}
+[00:02:26.850] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:27.070] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:27.070] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/faculty/courses","route":"/faculty/courses"}
+[00:02:27.070] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/courses color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/courses","o":"http://localhost:3001/faculty/courses","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200460073}
+[00:02:29.401] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:29.551] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:29.551] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/faculty/dashboard","route":"/faculty/dashboard"}
+[00:02:29.551] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/dashboard","o":"http://localhost:3001/faculty/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200462554}
+[00:02:35.246] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/courses/create color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/courses/[courseId]","o":"http://localhost:3001/faculty/courses/create","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200468253}
+[00:02:36.119] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200469128}
+[00:02:39.299] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/courses/create color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/courses/[courseId]","o":"http://localhost:3001/faculty/courses/create","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200472278}
+[00:02:39.515] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200472513}
+[00:02:53.313] Browser LOG     [v0] Login attempt: prof.smith@faculty.com
+[00:02:53.314] Browser LOG     [v0] Authentication result: {"email":"prof.smith@faculty.com","firstName":"Professor","id":"f1","lastName":"Smith","password":"Faculty@123","role":"faculty"}
+[00:02:53.314] Browser LOG     [v0] Redirecting to: /faculty/dashboard
+[00:02:53.680] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/dashboard","o":"http://localhost:3001/faculty/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200486683}
+[00:03:06.679] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:06.871] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:06.871] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/faculty/courses","route":"/faculty/courses"}
+[00:03:06.871] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/courses color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/courses","o":"http://localhost:3001/faculty/courses","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200499879}
+[00:03:08.706] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:08.960] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:08.960] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/faculty/dashboard","route":"/faculty/dashboard"}
+[00:03:08.960] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/dashboard","o":"http://localhost:3001/faculty/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200501937}
+[00:03:11.147] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:11.387] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:11.387] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/faculty/students","route":"/faculty/students"}
+[00:03:11.387] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/students color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/students","o":"http://localhost:3001/faculty/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200504390}
+[00:03:13.389] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:13.786] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:13.786] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/faculty/dashboard","route":"/faculty/dashboard"}
+[00:03:13.786] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/dashboard","o":"http://localhost:3001/faculty/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200506795}
+[00:03:27.045] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:27.272] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:27.273] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/faculty/courses","route":"/faculty/courses"}
+[00:03:27.273] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/courses color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/courses","o":"http://localhost:3001/faculty/courses","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200520274}
+[00:03:29.340] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:29.619] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:29.619] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/faculty/dashboard","route":"/faculty/dashboard"}
+[00:03:29.619] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/faculty/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/faculty/dashboard","o":"http://localhost:3001/faculty/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200522548}
+[00:03:31.605] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200524602}
+[00:03:46.321] Browser LOG     [v0] Login attempt: alice@student.com
+[00:03:46.321] Browser LOG     [v0] Authentication result: {"email":"alice@student.com","firstName":"Alice","id":"s1","lastName":"Johnson","password":"Student@123","role":"student"}
+[00:03:46.322] Browser LOG     [v0] Redirecting to: /student/dashboard
+[00:03:48.112] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/student/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/student/dashboard","o":"http://localhost:3001/student/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200541106}
+[00:03:55.654] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:55.915] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:55.915] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/student/courses/1","route":"/student/courses/1"}
+[00:03:55.915] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/student/courses/1 color: rgb(120, 120, 120) color: inherit {"dp":"/student/courses/1","o":"http://localhost:3001/student/courses/1","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200548923}
+[00:03:58.337] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:58.694] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:58.694] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/student/dashboard","route":"/student/dashboard"}
+[00:03:58.694] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/student/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/student/dashboard","o":"http://localhost:3001/student/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200551701}
+[00:04:03.578] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/student/courses color: rgb(120, 120, 120) color: inherit {"dp":"/student/courses","o":"http://localhost:3001/student/courses","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200556578}
+[00:04:04.370] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3001/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3001/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765200557368}
